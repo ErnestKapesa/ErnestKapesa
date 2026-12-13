@@ -127,8 +127,6 @@ Technical lead at a game studio making titles for PC, console and mobile, coveri
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ErnestKapesa&show_icons=true&hide_border=true&bg_color=0f172a&title_color=10b981&icon_color=10b981&text_color=e2e8f0&include_all_commits=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErnestKapesa&layout=compact&hide_border=true&bg_color=0f172a&title_color=10b981&text_color=e2e8f0&langs_count=8" alt="Top languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ErnestKapesa&bg_color=0f172a&color=e2e8f0&line=10b981&point=ffffff&area=true&area_color=10b981&hide_border=true&radius=8" alt="Contribution graph" />
-
 </div>
 
 ---
