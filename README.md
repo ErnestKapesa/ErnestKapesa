@@ -21,6 +21,18 @@ I'm an **AI-native engineer** who turns business problems into **working AI syst
 
 I work best as a **technical partner**: I scope the problem with you, design the system, build it, deploy it and keep it running.
 
+```ts
+const ernest = {
+  role: "AI-Native Engineer · Technical Partner",
+  base: ["Cape Town 🇿🇦", "Lusaka 🇿🇲"],
+  building: ["Chomi — AI buddy on WhatsApp & iMessage", "Rigo AI — irrigation decisions for farms"],
+  ships: ["AI agents", "RAG over company data", "messaging bots", "AI SaaS MVPs"],
+  industries: ["agritech", "e-mobility", "games", "consumer AI"],
+  principle: "Production over demos. Your data, your decisions.",
+  openTo: ["partnerships", "contracts", "technical co-founder"],
+};
+```
+
 ---
 
 ### 🏢 Companies I've built AI & technology for
@@ -120,12 +132,32 @@ Technical lead at a game studio making titles for PC, console and mobile, coveri
 
 ---
 
+### 🔥 Recently shipped
+
+<!--RECENT:START-->
+- [**lulu**](https://github.com/ErnestKapesa/lulu) · 🧠 Slack bot that grills your ideas and writes the project glossary + decision record as it goes. Supabase Edge Functions + Gemini tool calling. <sub>updated 2026-11-16</sub>
+- [**Rafiki**](https://github.com/ErnestKapesa/Rafiki) · 🧭 Web search as an adventure game: an AI companion scouts the live web and reports back with sources. Nebius × NVIDIA Global AI Hackathon. <sub>updated 2026-09-29</sub>
+- [**rigo-studio-desktop**](https://github.com/ErnestKapesa/rigo-studio-desktop) · 💧 Rigo Studio by Agririgo: free desktop app for crop scouting and traceability. Release downloads. <sub>updated 2026-09-27</sub>
+- [**synctime-**](https://github.com/ErnestKapesa/synctime-) · helping teachers synchronise <sub>updated 2026-09-26</sub>
+- [**bumbleways**](https://github.com/ErnestKapesa/bumbleways) · car-wash-website <sub>updated 2026-06-09</sub>
+<!--RECENT:END-->
+
+<sub>Updates automatically every 6 hours from my latest public pushes.</sub>
+
 ### 📈 GitHub activity
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ErnestKapesa&show_icons=true&hide_border=true&bg_color=0f172a&title_color=10b981&icon_color=10b981&text_color=e2e8f0&include_all_commits=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErnestKapesa&layout=compact&hide_border=true&bg_color=0f172a&title_color=10b981&text_color=e2e8f0&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=ErnestKapesa&hide_border=true&background=0f172a&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&stroke=1e293b" alt="Contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErnestKapesa/ErnestKapesa/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErnestKapesa/ErnestKapesa/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ErnestKapesa/ErnestKapesa/output/snake-dark.svg" />
+</picture>
 
 </div>
 
