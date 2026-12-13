@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:134e4a,100:10b981&height=210&section=header&text=Ernest%20Kapesa&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Engineer%20%C2%B7%20Technical%20Partner%20for%20African%20Businesses&descSize=17&descAlignY=58" width="100%" alt="Ernest Kapesa — AI-Native Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:134e4a,100:10b981&height=210&section=header&text=Ernest%20Kapesa&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=AI-Native%20Engineer%20%C2%B7%20Technical%20Partner%20for%20Growing%20Businesses&descSize=17&descAlignY=58" width="100%" alt="Ernest Kapesa — AI-Native Engineer" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=I+build+AI+products+that+ship+to+production.;Agents+on+WhatsApp%2C+iMessage+and+Slack.;Agritech+%C2%B7+E-mobility+%C2%B7+Games+%C2%B7+Consumer+AI.;From+idea+to+live+system%2C+end+to+end." alt="Typing intro" /></a>
 
@@ -8,7 +8,6 @@
 <a href="https://www.linkedin.com/in/ernestkapesa/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/ernestsalac"><img src="https://img.shields.io/badge/X-@ernestsalac-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <img src="https://img.shields.io/badge/Open%20to-Partnerships%20%26%20Contracts-10B981?style=for-the-badge" alt="Open to partnerships" />
-<img src="https://img.shields.io/badge/Based%20in-South%20Africa%20%C2%B7%20Zambia-134E4A?style=for-the-badge" alt="Location" />
 </p>
 
 </div>
@@ -17,14 +16,13 @@
 
 ### 👋 Hi, I'm Ernest
 
-I'm an **AI-native engineer** who turns business problems into **working AI systems**: agents that reason, call tools and reach people on the channels they already use. I've led the technology behind products in **agritech, electric mobility, gaming and consumer AI** across Southern Africa.
+I'm an **AI-native engineer** who turns business problems into **working AI systems**: agents that reason, call tools and reach people on the channels they already use. I've led the technology behind products in **agritech, electric mobility, gaming and consumer AI**.
 
 I work best as a **technical partner**: I scope the problem with you, design the system, build it, deploy it and keep it running.
 
 ```ts
 const ernest = {
   role: "AI-Native Engineer · Technical Partner",
-  base: ["Cape Town 🇿🇦", "Lusaka 🇿🇲"],
   building: ["Chomi — AI buddy on WhatsApp & iMessage", "Rigo AI — irrigation decisions for farms"],
   ships: ["AI agents", "RAG over company data", "messaging bots", "AI SaaS MVPs"],
   industries: ["agritech", "e-mobility", "games", "consumer AI"],
@@ -42,7 +40,7 @@ const ernest = {
 <td width="50%" valign="top">
 
 #### 🦒 [Jiraffe.ai](https://www.greengiraffetechnologies.com/) · Green Giraffe Technologies
-**AI engineering · Agritech, Zambia**
+**AI engineering · Agritech**
 
 A food supply-chain platform for farms: plot mapping, field operations, batch traceability and a buyer marketplace. Includes **"Ask Jiraffe"**, natural-language Q&A over farm records using **retrieval-augmented generation (RAG)**.
 
@@ -52,7 +50,7 @@ A food supply-chain platform for farms: plot mapping, field operations, batch tr
 <td width="50%" valign="top">
 
 #### 💧 [Agririgo · Rigo AI](https://agririgo.com)
-**AI engineer · Agritech, Cape Town & Lusaka**
+**AI engineer · Agritech**
 
 **Rigo AI** sends irrigated wine farms a ranked daily water brief **on WhatsApp**: which blocks need water, how much and when. It's built on the farm's own probe, weather and field data. Plus **[Rigo Studio](https://github.com/ErnestKapesa/rigo-studio-desktop)**, a free desktop app for scouting and traceability.
 
@@ -64,9 +62,9 @@ A food supply-chain platform for farms: plot mapping, field operations, batch tr
 <td width="50%" valign="top">
 
 #### ⚡ [Gaingo EV](https://gaingoev.com)
-**AI & software · Electric mobility, Zambia**
+**AI & software · Electric mobility**
 
-Software for an electric-motorbike **battery-swapping network** that serves taxi and delivery riders through smart charging stations across Zambia.
+Software for an electric-motorbike **battery-swapping network** that serves taxi and delivery riders through a network of smart charging stations.
 
 `E-mobility` `IoT` `Web platform`
 
@@ -74,7 +72,7 @@ Software for an electric-motorbike **battery-swapping network** that serves taxi
 <td width="50%" valign="top">
 
 #### 🎮 [Chroma Pixel Games](https://chromapixelgames.com)
-**Lead Tech Developer · Games, Lusaka**
+**Lead Tech Developer · Games**
 
 Technical lead at a game studio making titles for PC, console and mobile, covering engine work, tooling and web/HTML5 games.
 
@@ -94,7 +92,7 @@ Technical lead at a game studio making titles for PC, console and mobile, coveri
 | 🧠 | [**Lulu**](https://github.com/ErnestKapesa/lulu) | A Slack bot that questions you about an idea and writes the project's glossary and decision record as it goes | TypeScript, Supabase Edge Functions, Gemini tool calling |
 | 🧭 | [**Rafiki**](https://github.com/ErnestKapesa/Rafiki) | Web search as an adventure game: a companion plans the trip, scouts the live web and reports back with sources. Built for the Nebius × NVIDIA Global AI Hackathon | TypeScript, NVIDIA Nemotron, Tavily, Supabase, three.js |
 | 👻 | [**Ghostagotchi**](https://github.com/ErnestKapesa/Ghostagotchi) | An AI ghost companion: the 90s virtual pet reimagined across AR (iOS) and the web. Built for the Kiroween hackathon | TypeScript, Next.js, Postgres |
-| 🔌 | [**Power Connect**](https://github.com/ErnestKapesa/Power-Connect-) | An AI platform for Zambia's ZESCO load-shedding schedules | AI, Web |
+| 🔌 | [**Power Connect**](https://github.com/ErnestKapesa/Power-Connect-) | An AI platform that helps people plan around power-outage schedules | AI, Web |
 | 🧾 | [**Chikondi POS**](https://github.com/ErnestKapesa/chikondi-pos) | An offline-first point of sale for micro-enterprises | JavaScript |
 
 ---
@@ -104,7 +102,7 @@ Technical lead at a game studio making titles for PC, console and mobile, coveri
 - **Production, not demos.** I ship systems that handle real messages, real users and real billing flows, with the monitoring, retries and fallbacks that requires.
 - **Meet users where they are.** I build on WhatsApp, iMessage, Slack and the browser, so nobody has to install a new app.
 - **Responsible AI by default.** Answers are grounded in your own data (RAG), people stay in control of the decisions, and data handling is consent-first (POPIA-aware).
-- **Lean and cost-aware.** I use serverless, Postgres and the right-sized model for the job, so the solution fits an African startup budget.
+- **Lean and cost-aware.** I use serverless, Postgres and the right-sized model for the job, so the solution fits a startup budget.
 - **Clear ownership.** Decisions are written down, the code is readable and handover docs are included. You're never locked in.
 
 ### 🛠️ What I can build for you
