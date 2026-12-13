@@ -88,7 +88,7 @@ Technical lead at a game studio making titles for PC, console and mobile, coveri
 
 | | Product | What it does | Built with |
 |:-:|---|---|---|
-| 💬 | **Chomi** | An AI discovery buddy for your local life on **WhatsApp and iMessage**. It onboards you in conversation, learns your interests, searches the live web for things to do, sends reminders and safety check-ins, and handles recurring subscription billing. Live in production. | Python, FastAPI, LLM tool calling, Tavily, WhatsApp Cloud API, iMessage, PayFast |
+| 💬 | **Chomi** | An AI discovery buddy for your local life on **WhatsApp and iMessage**. It onboards you in conversation, learns your interests, searches the live web for things to do, sends reminders and safety check-ins, and handles recurring subscription billing. Live in production. | Python, FastAPI, LLM tool calling, Tavily, WhatsApp Cloud API, iMessage, recurring payments |
 | 🧠 | [**Lulu**](https://github.com/ErnestKapesa/lulu) | A Slack bot that questions you about an idea and writes the project's glossary and decision record as it goes | TypeScript, Supabase Edge Functions, Gemini tool calling |
 | 🧭 | [**Rafiki**](https://github.com/ErnestKapesa/Rafiki) | Web search as an adventure game: a companion plans the trip, scouts the live web and reports back with sources. Built for the Nebius × NVIDIA Global AI Hackathon | TypeScript, NVIDIA Nemotron, Tavily, Supabase, three.js |
 | 👻 | [**Ghostagotchi**](https://github.com/ErnestKapesa/Ghostagotchi) | An AI ghost companion: the 90s virtual pet reimagined across AR (iOS) and the web. Built for the Kiroween hackathon | TypeScript, Next.js, Postgres |
@@ -101,7 +101,7 @@ Technical lead at a game studio making titles for PC, console and mobile, coveri
 
 - **Production, not demos.** I ship systems that handle real messages, real users and real billing flows, with the monitoring, retries and fallbacks that requires.
 - **Meet users where they are.** I build on WhatsApp, iMessage, Slack and the browser, so nobody has to install a new app.
-- **Responsible AI by default.** Answers are grounded in your own data (RAG), people stay in control of the decisions, and data handling is consent-first (POPIA-aware).
+- **Responsible AI by default.** Answers are grounded in your own data (RAG), people stay in control of the decisions, and data handling is consent-first and privacy-law aware.
 - **Lean and cost-aware.** I use serverless, Postgres and the right-sized model for the job, so the solution fits a startup budget.
 - **Clear ownership.** Decisions are written down, the code is readable and handover docs are included. You're never locked in.
 
